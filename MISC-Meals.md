@@ -4,7 +4,9 @@ I simple food made in the Cooking pot using any Flour and Chicken Cutlets. This 
 ![image](https://github.com/user-attachments/assets/a947b146-c731-49a4-9307-501500ac421a)
 
 # Stew
-I more nourishing Meal. "Do you have stew?" asked man, "Yes" was replied. "What type?" he asked, "Yes" was the only response. This meal requires wheat flour (Will be changed to any in Bakery Update), two vegetables and any raw meat in the cooking pot. You will need a bowl to retrieve it.
+I more nourishing Meal. This meal requires wheat flour (Will be changed to any in Bakery Update), two vegetables and any raw meat in the cooking pot. You will need a bowl to retrieve it.
 
 
 ![image](https://github.com/user-attachments/assets/9240f147-3e99-4709-8719-d904d665e61c)
+
+"Do you have stew?" asked man, "Yes" was replied. "What type?" he asked, "Yes" was the only response.
